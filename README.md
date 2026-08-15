@@ -98,4 +98,3 @@ npm run preview
 
 ---
 
-**Built with ❤️ by MiniMax Agent**
